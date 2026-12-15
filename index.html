@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youssef Ahmed</title>
+  <meta name="description" content="Youssef Ahmed: Python developer. NumpadControl, MEGA SNAKE, cozy_tui, YoTerm, Liqe-Liquid and more.">
+  <link rel="icon" href="https://avatars.githubusercontent.com/youssefahmed2017?s=64">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.js"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/material-dynamic-colors@1.1.4/dist/cdn/material-dynamic-colors.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<header class="fixed surface-container">
+  <nav>
+    <a href="#top" class="max"><h6>Youssef Ahmed</h6></a>
+    <div class="m l">
+      <a class="button transparent" href="#projects">Projects</a>
+      <a class="button transparent" href="#more">More</a>
+      <a class="button transparent" href="#about">About</a>
+    </div>
+    <button class="circle transparent" id="mode" title="Light or dark">
+      <i>light_mode</i>
+    </button>
+    <a class="button" href="https://github.com/youssefahmed2017">
+      <i>code</i><span class="m l">GitHub</span>
+    </a>
+  </nav>
+</header>
+
+<main class="responsive" id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <article class="surface-container-low extra-round padding">
+      <div class="grid middle-align">
+        <div class="s12 m8 l8">
+          <p class="mono label">python · rust · c · html/css/js</p>
+          <h2>Hi, I'm Youssef.</h2>
+          <p class="large-text">
+            I build tools I want to use myself: a control deck out of a $10 numpad,
+            a terminal emulator that draws on the GPU, a TUI framework for Python,
+            and a snake game with far more features than it needs.
+          </p>
+          <nav class="wrap">
+            <a class="button large" href="#projects"><i>arrow_downward</i><span>See projects</span></a>
+            <a class="button large border" href="https://github.com/youssefahmed2017"><i>code</i><span>GitHub</span></a>
+          </nav>
+        </div>
+        <div class="s12 m4 l4 center-align">
+          <div class="shape sided-cookie9 avatar">
+            <img src="https://avatars.githubusercontent.com/youssefahmed2017?s=400" alt="Youssef's GitHub avatar">
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- Featured -->
+  <section id="projects">
+    <h4 class="section-title">Projects</h4>
+    <div class="grid">
+
+      <article class="s12 l8 round no-padding surface-container">
+        <img class="media cover-top" src="img/numpad.png" alt="NumpadControl settings window with a macro on the selected key" loading="lazy">
+        <div class="padding">
+          <nav>
+            <h5 class="max">NumpadControl</h5>
+            <span class="chip small">Linux · Windows</span>
+          </nav>
+          <p>
+            Turns a cheap USB numpad into a Stream Deck-style pad. Each key has press, hold and
+            double tap, profiles switch with the focused app, and it can drive OBS, run macros,
+            change the volume or hit a panic button. Set up in a window, no code.
+          </p>
+          <div class="chips">
+            <span class="chip small">Python</span><span class="chip small">PySide6</span>
+            <span class="chip small">evdev</span><span class="chip small">GPL-3.0</span>
+          </div>
+          <nav class="wrap">
+            <a class="button" href="https://numpad.ahmedabdou.net"><i>open_in_new</i><span>Website</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/numpad-control"><i>code</i><span>Source</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/numpad-controllib"><span>Profile library</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="s12 l4 round no-padding secondary-container">
+        <div class="padding">
+          <h5>cozy_tui</h5>
+          <p>
+            A small cross-platform TUI framework for Python. 40+ widgets, flex layout,
+            reactive state, 30+ themes and mouse support, drawn with raw VT sequences.
+            No CSS layer to learn.
+          </p>
+          <div class="chips">
+            <span class="chip small">Python</span><span class="chip small">PyPI</span>
+          </div>
+          <nav class="wrap">
+            <a class="button" href="https://pypi.org/project/cozy-tui"><i>download</i><span>PyPI</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/cozy_tui"><i>code</i><span>Source</span></a>
+          </nav>
+        </div>
+        <img class="media gif" src="img/cozytui.gif" alt="2048 running in the terminal with cozy_tui" loading="lazy">
+      </article>
+
+      <article class="s12 m6 round no-padding surface-container">
+        <img class="media cover" src="img/snake.png" alt="MEGA SNAKE main menu" loading="lazy">
+        <div class="padding">
+          <h5>MEGA SNAKE</h5>
+          <p>
+            Snake with way too many features: 9 modes, chaos events, a roguelite perk mode,
+            45 achievements, gamepad support and 4-player LAN or online play. The host runs
+            the game, guests send inputs through a Cloudflare Workers relay.
+          </p>
+          <div class="chips">
+            <span class="chip small">pygame-ce</span><span class="chip small">Multiplayer</span>
+          </div>
+          <nav class="wrap">
+            <a class="button" href="https://mega-snake-game.vercel.app"><i>sports_esports</i><span>Play</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/mega-snake"><i>code</i><span>Source</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="s12 m6 round no-padding surface-container">
+        <img class="media cover" src="img/yoterm.png" alt="YoTerm showing gradient text inside the terminal" loading="lazy">
+        <div class="padding">
+          <h5>YoTerm</h5>
+          <p>
+            A terminal emulator for Windows, written from scratch in Python. Every glyph is
+            drawn on the GPU with ModernGL, it passes a VT100/VT220 test suite, and its own
+            escape sequences add real gradients, inline images, video and zones.
+          </p>
+          <div class="chips">
+            <span class="chip small">Python</span><span class="chip small">ModernGL</span>
+            <span class="chip small">ConPTY</span>
+          </div>
+          <nav class="wrap">
+            <a class="button border" href="https://github.com/youssefahmed2017/YoTerm"><i>code</i><span>Source</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="s12 m6 round no-padding surface-container">
+        <img class="media cover" src="img/liqe.png" alt="Liqe-Liquid glass controls over a photo" loading="lazy">
+        <div class="padding">
+          <h5>Liqe-Liquid</h5>
+          <p>
+            A liquid glass material and control set for the web. It bends light at its edges
+            and keeps text readable. The motion numbers are measured frame by frame, then
+            tuned for the browser.
+          </p>
+          <div class="chips">
+            <span class="chip small">JavaScript</span><span class="chip small">npm</span>
+            <span class="chip small">MIT</span>
+          </div>
+          <nav class="wrap">
+            <a class="button" href="https://youssefahmed2017.github.io/Liqe-Liquid/"><i>open_in_new</i><span>Demos</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/Liqe-Liquid"><i>code</i><span>Source</span></a>
+          </nav>
+        </div>
+      </article>
+
+      <article class="s12 m6 round no-padding tertiary-container">
+<pre class="tank mono" aria-label="ASCII aquarium">  Money: $141   Food: 15   Fish: 6   Night
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      zz    zz                    /^\ /^\
+      o>   &lt;o          &lt;o        | | | |
+     )               ___        _|_|_|_|_
+    (      ~~~~~~   /   \       |       |
+     )     \____/   \___/       |_______|
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</pre>
+        <div class="padding">
+          <h5>TermQuarium</h5>
+          <p>
+            A cozy aquarium that runs in your terminal, built on cozy_tui. Fish have names,
+            moods, friendships and sleep, and the tank keeps going with day and night
+            whether you watch or not.
+          </p>
+          <div class="chips">
+            <span class="chip small">Python</span><span class="chip small">cozy_tui</span>
+          </div>
+          <nav class="wrap">
+            <a class="button" href="https://termquarium.vercel.app"><i>open_in_new</i><span>Website</span></a>
+            <a class="button border" href="https://github.com/youssefahmed2017/TermQuarium"><i>code</i><span>Source</span></a>
+          </nav>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- More -->
+  <section id="more">
+    <h4 class="section-title">More</h4>
+    <article class="round surface-container no-padding">
+      <ul class="list border">
+        <li>
+          <i>mouse</i>
+          <a class="max" href="https://github.com/youssefahmed2017/w10ctl">
+            <h6 class="small">w10ctl</h6>
+            <div>Measure, tune and remap a cheap 2.4 GHz mouse on Linux: gestures, profiles, gamer mode, optional HID-BPF kernel mode. On the AUR.</div>
+          </a>
+          <span class="chip small m l">GTK4</span>
+        </li>
+        <li>
+          <i>terminal</i>
+          <a class="max" href="https://github.com/youssefahmed2017/PMEHpp">
+            <h6 class="small">PunishMeEvenHarder++</h6>
+            <div>A language harder than assembly, because you write the assembly too. Compiles to native Linux x86-64.</div>
+          </a>
+          <span class="chip small m l">Language</span>
+        </li>
+        <li>
+          <i>calculate</i>
+          <a class="max" href="https://github.com/youssefahmed2017/UltraCalc">
+            <h6 class="small">UltraCalc</h6>
+            <div>Calculator, equation checker (1+1=11 is wrong) and grapher with polar, parametric and GPU 3D plots.</div>
+          </a>
+          <span class="chip small m l">Python</span>
+        </li>
+        <li>
+          <i>build</i>
+          <a class="max" href="https://github.com/youssefahmed2017/EasyUtils">
+            <h6 class="small">EasyUtils</h6>
+            <div>Readable helpers for everyday Python: loops that read like English, input that re-asks, one-line file handling. No dependencies.</div>
+          </a>
+          <span class="chip small m l">Python</span>
+        </li>
+        <li>
+          <i>handyman</i>
+          <a class="max" href="https://github.com/youssefahmed2017/cozy-utils">
+            <h6 class="small">cozy-utils</h6>
+            <div>A coreutils-style toolbox behind one <span class="mono">toolbox</span> command: color, icons and syntax highlighting in the terminal, JSON Lines when piped.</div>
+          </a>
+          <span class="chip small m l">Python</span>
+        </li>
+        <li>
+          <i>chevron_right</i>
+          <a class="max" href="https://github.com/youssefahmed2017/Powerful-PowerShell">
+            <h6 class="small">Powerful PowerShell</h6>
+            <div>A single-file PowerShell profile with bookmarks, git shortcuts and a prompt theme engine.</div>
+          </a>
+          <span class="chip small m l">PowerShell</span>
+        </li>
+        <li>
+          <i>data_object</i>
+          <a class="max" href="https://github.com/youssefahmed2017/custom-parser">
+            <h6 class="small">CustomParser</h6>
+            <div>Template parsing with your own delimiters, nested paths, list slicing and default values.</div>
+          </a>
+          <span class="chip small m l">Python</span>
+        </li>
+        <li>
+          <i>code_blocks</i>
+          <a class="max" href="https://github.com/youssefahmed2017/Sprig">
+            <h6 class="small">Sprig</h6>
+            <div>A small interpreted language with typed variables, functions and string interpolation. Work in progress.</div>
+          </a>
+          <span class="chip small m l">Language</span>
+        </li>
+        <li>
+          <i>help</i>
+          <a class="max" href="https://github.com/youssefahmed2017/unhingedOracle">
+            <h6 class="small">Unhinged Oracle</h6>
+            <div>Ask it anything. It answers with total, made-up confidence and gets worse the longer you ask.</div>
+          </a>
+          <span class="chip small m l">Terminal</span>
+        </li>
+        <li>
+          <i>local_hospital</i>
+          <a class="max" href="https://github.com/youssefahmed2017/clinic-app">
+            <h6 class="small">Clinic Patient Manager</h6>
+            <div>A local Flask app for keeping a clinic's patient list, with photos and one-click backups.</div>
+          </a>
+          <span class="chip small m l">Flask</span>
+        </li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h4 class="section-title">About</h4>
+    <div class="grid">
+      <article class="s12 m8 round surface-container padding">
+        <p class="large-text">
+          I'm a Python developer. I learned through the 100 Days of Code course and kept
+          going by building things. Most of my projects start as something I wanted on my
+          own machine, then grow docs, tests and a website.
+        </p>
+        <p>
+          These days I also write some Rust, C and JavaScript. I use Arch, by the way.
+        </p>
+      </article>
+      <article class="s12 m4 round primary-container padding">
+        <h6>Elsewhere</h6>
+        <ul class="list">
+          <li><i>code</i><a class="max" href="https://github.com/youssefahmed2017">GitHub</a></li>
+          <li><i>package_2</i><a class="max" href="https://pypi.org/project/cozy-tui">PyPI</a></li>
+          <li><i>alternate_email</i><a class="max" href="https://x.com/YoussefMPR">X / Twitter</a></li>
+          <li><i>coffee</i><a class="max" href="https://ko-fi.com/youssefahmedabdou">Ko-fi</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer class="center-align padding">
+    <p class="small-text">Youssef Ahmed · Built with BeerCSS</p>
+  </footer>
+</main>
+
+<!-- Mobile bottom bar, like the M3 sites -->
+<nav class="bottom s">
+  <a href="#top"><i>home</i><span>Home</span></a>
+  <a href="#projects"><i>apps</i><span>Projects</span></a>
+  <a href="#more"><i>list</i><span>More</span></a>
+  <a href="#about"><i>person</i><span>About</span></a>
+</nav>
+
+<script type="module">
+  // Arch blue as the seed: keeps it personal and away from the default lavender.
+  const SEED = "#1793d1";
+  const btn = document.getElementById("mode");
+  const saved = localStorage.getItem("mode");
+  let mode = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+
+  async function apply() {
+    await ui("theme", SEED);
+    ui("mode", mode);
+    btn.querySelector("i").textContent = mode === "dark" ? "light_mode" : "dark_mode";
+  }
+  btn.addEventListener("click", () => {
+    mode = mode === "dark" ? "light" : "dark";
+    localStorage.setItem("mode", mode);
+    apply();
+  });
+  apply();
+</script>
+</body>
+</html>

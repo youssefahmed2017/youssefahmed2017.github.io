@@ -1,0 +1,46 @@
+/* Plain system font, no italics anywhere. */
+:root { --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+* { font-style: normal !important; }
+
+main.responsive { max-width: 72rem; padding-block: 1rem 6rem; }
+section { scroll-margin-top: 5rem; margin-block-end: 3rem; }
+.section-title { margin: 0 0 1rem .25rem; }
+
+.mono { font-family: ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace; }
+.label { opacity: .7; margin: 0; }
+.large-text { font-size: 1.15rem; line-height: 1.6; max-width: 42rem; }
+
+.hero article { padding: 2.5rem; }
+.hero h2 { margin-block: .5rem 1rem; }
+.avatar { inline-size: 14rem; block-size: 14rem; margin-inline: auto !important; }
+.avatar img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+article.no-padding { overflow: hidden; }
+.cover { aspect-ratio: 16 / 9; object-fit: cover; }
+.cover-top { aspect-ratio: 16 / 8; object-fit: cover; object-position: top left; }
+.gif { display: block; max-block-size: 18rem; object-fit: contain; background: #000; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .75rem; }
+
+.tank {
+  margin: 0;
+  padding: 1.5rem;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  font-size: .85rem;
+  line-height: 1.35;
+  background: rgba(0, 0, 0, .25);
+}
+
+.list a { color: inherit; }
+.list li > a > div { opacity: .8; }
+
+@media (max-width: 600px) {
+  .hero article { padding: 1.5rem; }
+  .avatar { inline-size: 10rem; block-size: 10rem; }
+}
+
+/* Own image rule: BeerCSS stretches article > img.responsive to the card height. */
+.media { display: block; inline-size: 100%; }
+.list li > a.max { display: block; }
